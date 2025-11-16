@@ -1,0 +1,24 @@
+# Root ignores
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node/Next artifacts (frontend)
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.idea/
+.vscode/
+Thumbs.db
+
